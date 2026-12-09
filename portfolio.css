@@ -246,16 +246,19 @@ h1 {
   margin-top: 8px;
 }
 
-.actions span {
+.actions a {
   display: grid;
   place-items: center;
   min-height: 44px;
   padding: 6px;
+  font-family: Poppins, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
 }
 
-.actions img {
-  width: auto;
-  height: 19px;
+.actions a:hover {
+  text-decoration: underline;
 }
 
 .gallery {
@@ -632,10 +635,7 @@ footer {
     margin: 0;
   }
 
-  .actions span { padding: 0 10px; }
-  .actions span:first-child img { width: 90px; height: 18px; }
-  .actions span:last-child img { width: 78px; height: 16px; }
-  .actions img { max-width: none; height: auto; }
+  .actions a { padding: 0 10px; font-size: 12px; white-space: nowrap; }
 
   .gallery {
     position: absolute;

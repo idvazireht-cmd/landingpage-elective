@@ -340,9 +340,13 @@ h1 {
   height: auto;
 }
 
-.tape {
-  width: auto;
-  height: 37px;
+.bio h2,
+.skills h2,
+.projects-intro h2,
+#contact h2 {
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.35;
 }
 
 .bio p,
@@ -692,16 +696,17 @@ footer {
   .skills { left: 747px; width: 270px; }
   .tools { right: 0; left: 1017px; padding: 0; border: 0; }
 
-  .middle .tape,
-  .lower .tape {
+  .bio h2,
+  .skills h2,
+  .projects-intro h2,
+  #contact h2 {
     position: absolute;
-    max-width: none;
   }
 
-  .bio .tape { top: 20px; left: 1px; width: 92px; height: 39px; }
-  .skills .tape { top: 22px; left: 20px; width: 92px; height: 39px; }
-  .projects-intro .tape { top: 76px; left: 23px; width: 163px; height: 37px; }
-  #contact .tape { top: 6px; left: 33px; width: 92px; height: 27px; }
+  .bio h2 { top: 28px; left: 20px; }
+  .skills h2 { top: 28px; left: 25px; }
+  .projects-intro h2 { top: 76px; left: 23px; }
+  #contact h2 { top: 6px; left: 33px; }
 
   .bio p {
     position: absolute;
@@ -825,6 +830,8 @@ footer {
     font-size: 14.41px;
     line-height: 19.5px;
   }
+
+  .projects-intro h2 { top: 76px; left: 41.8px; }
 
   .project {
     position: absolute;
